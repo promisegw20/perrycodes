@@ -1,0 +1,61 @@
+/* import Tailwind CSS v4 into stylesheet */
+@import "tailwindcss";
+
+
+/* register local fonts */
+@font-face {
+    font-family: "Bricolage Grotesque";
+    src: url("/fonts/bricolage-grotesque.woff2") format("woff2");
+    font-weight: 200 800;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Hanken Grotesk";
+    src: url("/fonts/hanken-grotesk.woff2") format("woff2");
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "JetBrains Mono";
+    src: url("/fonts/jetbrains-mono.woff2") format("woff2");
+    font-weight: 100 800;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Pixelify Sans";
+    src: url("/fonts/pixelify-sans.woff2") format("woff2");
+    font-weight: 400 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+
+/* define custom typography tokens for Tailwind */
+@theme {
+    --font-heading: "Bricolage Grotesque", sans-serif;
+    --font-sans: "Hanken Grotesk", sans-serif;
+    --font-mono: "JetBrains Mono", monospace;
+    --font-pixel: "Pixelify Sans", sans-serif;
+}
+
+
+/* establish global typography defaults */
+@layer base {
+    body {
+        font-family: var(--font-sans);
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+        font-family: var(--font-heading);
+    }
+
+    code, pre {
+        font-family: var(--font-mono);
+    }
+}
